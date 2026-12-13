@@ -1,96 +1,104 @@
-<p align="center">
- <img src="https://github.com/user-attachments/assets/91cb0d48-78e5-40cb-a1c6-a2922e9b10b7"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/pixel-room?username=pranav-prog-master&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/pixel-room?username=pranav-prog-master&mode=dark&v=2026-11-11" width="100%" alt="Badgujar Pranav's pixel studio" />
+</picture>
+
+![Badgujar Pranav GitHub avatar](https://avatars.githubusercontent.com/u/177521167?u=b244eabf854c0866bcc7946f9b611666a086f6bb&v=4)
+
+*RECRUITER SIGNAL BRIEF · pranav-prog-master*
+
+# Badgujar Pranav
+
+## Frontend or full-stack engineer
+
+Aspiring Software Engineer | Problem Solver | I Crafting Clean & Optimized Code | UX/UI Focused | Skilled in React, Node.js, EJS , MongoDB, Tailwind CSS
+
+**● Building and sharing work in public**
+
+*Based in Ahmedabad*
+
+[GitHub](https://github.com/pranav-prog-master)
+
+## Identity, with signal
+
+<table width="100%">
+<tr>
+<td width="64%" valign="top">
+<p>Aspiring Software Engineer | Problem Solver | I Crafting Clean &amp; Optimized Code | UX/UI Focused | Skilled in React, Node.js, EJS , MongoDB, Tailwind CSS</p>
+<p><strong>Focus:</strong> <code>JavaScript</code> · <code>Python</code> · <code>TypeScript</code></p>
+<p><sub>Thoughtful collaboration, ambitious products, and useful open source.</sub></p>
+</td>
+<td width="36%" valign="top">
+<p><code>LIVE SIGNAL</code></p>
+<p>
+<strong>31</strong> repos<br />
+<strong>0</strong> stars<br />
+<strong>101</strong> contributions<br />
+<strong>2</strong> followers
 </p>
+</td>
+</tr>
+</table>
 
-<h1 align="center">Hi 👋, I'm Badgujar Pranav</h1>
-<h3 align="center">A passionate Frontend and backend developer from India</h3>
+## ⚡ whoami
 
-- 👨‍💻 I’m currently working on [Airbnb Clone](https://github.com/Pranav-prog-master/Airbnb_Clone.git)
-- 🌱 Currently learning: **MERN Stack (MongoDB, Express, React, Node.js) + Vite**
-- 📝 I regularly update Tech Information in Linkedin and Instagram on [Pranav Badgujar](https://linkedin.com/in/pranav-badgujar-821224319) and [mr_pranav.xb](https://www.instagram.com/mr_pranav.xb_21?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==)
-- 💬 Ask me about **Html, Css, Javascript, Java, C and C++**
-- 📫 How to reach me **pranavbadgujar843@outlook.com**
-
----
-
-## 🚀 **About Me**
-
-```javascript
-const pranav = {
-    name: "Pranav Badgujar",
-    role: "Full Stack Developer",
-    education: "B.Tech - Rai University, Ahmedabad",
-    currentFocus: ["React.js", "DSA", "Backend"],
-    expertise: {
-        frontend: ["React.js", "Next.js", "TypeScript", "Tailwind", "Bootstrap],
-        backend: ["Node.js", "Express", "MongoDB", "MySQL" , "Qraphql"],
-        design: ["Figma", "UI/UX"],
-        cloud: ["Vercel", "Netlify", "Render"],
-        database: ["MySql" , "MongoDB", "Postgresql", "Redis", "Supabase"]
-    },
-    motto: "Coding solutions, not just programs!"
+```typescript
+const pranav_prog_master: Developer = {
+  name:      "Badgujar Pranav",
+  role:      "Frontend or full-stack engineer",
+  location:  "Ahmedabad",
+  currently: "building in public",
+  stack:     ["JavaScript", "Python", "TypeScript", "CSS", "EJS", "Java"],
+  mantra:    "Make useful things, then make them delightful 🚀",
 };
 ```
 
-<br clear="right"/>
+> Aspiring Software Engineer | Problem Solver | I Crafting Clean & Optimized Code | UX/UI Focused | Skilled in React, Node.js, EJS , MongoDB, Tailwind CSS
+>
+> **Collaborations welcome when they are meaningful 🤝**
 
----
-<details open>
-<summary>Developer Quote</summary>
-<p align="center">
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&random=true&width=435&lines=Coding+like+poetry+should+be+short+;and+concise.++-+Santosh+Kalwar" alt="Typing SVG" /></a>
-</p>
-</details>
+![Section divider](https://www.gitskins.com/api/readme-reference/divider?username=pranav-prog-master&theme=neon&v=readme-reference-2)
 
-<h3 align="left">🤝 Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/pranav-badgujar-821224319" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Linkedin logo" /></a>
-<a href="pranavbadgujar843@gmail.com" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Gmail logo" /></a>
-<a href="https://leetcode.com/u/pranavbadgujar/" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/static/v1?message=Leetcode&logo=leetcode&label=&color=5e5b5b&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="leetcode logo" /></a>
-<a href="https://stackoverflow.com/users/30034541/pranav-badgujar" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/static/v1?message=Stackoverflow&logo=stackover&label=&color=aca537&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Stackoverflow logo" /></a>
-<a href="https://www.instagram.com/mr_pranav.xb_21" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Instagram logo" /></a>
-<a href="https://www.threads.net/@mr_pranav.xb_21" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/static/v1?message=Threads&logo=threads&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="Threads logo" /></a>
-<a href="https://www.hackerrank.com/profile/pranavbadgujar81" target="_blank" rel="noopener noreferrer">
-<img src="https://img.shields.io/static/v1?message=HackerRank&logo=hackerrank&label=&color=#008a00&logoColor=white&labelColor=&style=for-the-badge" height="32" alt="HackerRank logo" /></a>
-</p>
+## ⚔️ Tech Arsenal
 
-<h3 align="left">Languages and Tools:</h3>
+![Tech stack](https://skillicons.dev/icons?i=javascript%2Cpython%2Ctypescript%2Ccss%2Cjava%2Ccpp%2Cc&perline=8&theme=dark)
 
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![EJS](https://img.shields.io/badge/ejs-%23B4CA65.svg?style=for-the-badge&logo=ejs&logoColor=black) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+## What moves the work
 
+<table width="100%">
+<tr>
+<td colspan="3">
+<sub>CURRENT FOCUS</sub>
+<h3>Ideas taking shape</h3>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<h3><code>01</code></h3>
+<p><strong>JavaScript</strong><br />
+<sub>Current focus</sub></p>
+</td>
+<td width="33%" valign="top">
+<h3><code>02</code></h3>
+<p><strong>Python</strong><br />
+<sub>In the build queue</sub></p>
+</td>
+<td width="34%" valign="top">
+<h3><code>03</code></h3>
+<p><strong>TypeScript</strong><br />
+<sub>In the build queue</sub></p>
+</td>
+</tr>
+</table>
 
-<details open>
-<summary>GitHub Contribution Chart</summary>
-<p align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Pranav-prog-master&theme=github-compact&area=true&hide_border=true&custom_title=Contribution%20Graph&bg_color=000000&color=C2FFC7&line=CB9DF0&point=C2FFC7&area_color=CB9DF0" />
-</p>
-</details>
+## Selected Repositories
 
----
+![Selected Repositories](./assets/selected-repositories.svg)
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Pranav-prog-master&label=Profile%20views&color=0e75b6&style=flat" alt="Pranav-prog-master" /> 
-</p>
+Repositories: [training-module-api](https://github.com/pranav-prog-master/training-module-api) · [MOVIESHUB](https://github.com/pranav-prog-master/MOVIESHUB) · [IBM](https://github.com/pranav-prog-master/IBM) · [Webcam](https://github.com/pranav-prog-master/Webcam)
 
----
+## Contribution Activity
 
-## 📊 GitHub Stats:
-
-![](https://github-readme-stats.shion.dev/api?username=pranav-prog-master&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=pranav-prog-master&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=pranav-prog-master&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![Contribution Activity](./assets/contribution-activity.svg)
 
 
-
-## 🎨 My Animations:
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pranav-prog-master/Pranav-prog-master/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Pranav-prog-master/Pranav-prog-master/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Pranav-prog-master/Pranav-prog-master/output/pacman-contribution-graph.svg">
-</picture>
