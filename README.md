@@ -77,22 +77,16 @@ const pranav_prog_master: Developer = {
 
 ## ⚔️ Tech Arsenal
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,python,ts,css,java,cpp,c" alt="JavaScript, Python, TypeScript, CSS, Java, C++, C"/>
-</p>
-
-<p align="center"><b>🧠 AI / ML · ⚙️ Automation</b></p>
-
 <h3 align="center">Programming Languages</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,rust,css" alt="Python, JavaScript, TypeScript, C, C++, Java, Rust, CSS"/><br/>
-  <img src="https://img.shields.io/badge/EJS-A91E50?style=for-the-badge&logo=ejs&logoColor=white" alt="EJS"/>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,rust,css" alt="Python, JavaScript, TypeScript, C, C++, Java, Rust, CSS"/>
+  <img src="assets/ejs.svg" width="48" height="48" alt="EJS"/>
 </p>
 
 <h3 align="center">Backend Development &amp; Frameworks</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,react,nextjs,tailwind" alt="Node.js, Express.js, FastAPI, Flask, Django, React, Next.js, Tailwind CSS"/><br/>
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge" alt="REST API"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,react,nextjs,tailwind" alt="Node.js, Express.js, FastAPI, Flask, Django, React, Next.js, Tailwind CSS"/>
+  <img src="assets/restapi.svg" width="48" height="48" alt="REST API"/>
 </p>
 
 <h3 align="center">Databases</h3>
@@ -115,8 +109,8 @@ const pranav_prog_master: Developer = {
 
 <h3 align="center">Design &amp; UI/UX</h3>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=figma" alt="Figma"/><br/>
-  <img src="https://img.shields.io/badge/Responsive_Web_Design-1572B6?style=for-the-badge" alt="Responsive Web Design"/>
+  <img src="https://skillicons.dev/icons?i=figma" alt="Figma"/>
+  <img src="assets/responsive.svg" width="48" height="48" alt="Responsive Web Design"/>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
