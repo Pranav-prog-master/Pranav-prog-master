@@ -139,7 +139,18 @@ const pranav_prog_master: Developer = {
 </p>
 
 <p align="center">
-  <img src="activity-black.svg" width="100%" alt="Selected repositories and contribution space shooter"/>
+  <picture><img src="activity/assets/repos-title.svg" width="100%" alt="Selected repositories"/></picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Pranav-prog-master/training-module-api"><img src="activity/assets/card-1.svg" width="49%" alt="training-module-api"/></a>
+  <a href="https://github.com/Pranav-prog-master/MOVIESHUB"><img src="activity/assets/card-2.svg" width="49%" alt="MOVIESHUB"/></a>
+  <a href="https://github.com/Pranav-prog-master/IBM"><img src="activity/assets/card-3.svg" width="49%" alt="IBM"/></a>
+  <a href="https://github.com/Pranav-prog-master/Webcam"><img src="activity/assets/card-4.svg" width="49%" alt="Webcam"/></a>
+</p>
+
+<p align="center">
+  <picture><img src="activity/assets/activity.svg" width="100%" alt="Contribution activity"/></picture>
 </p>
 
 ## 🏆 Beyond the Code
