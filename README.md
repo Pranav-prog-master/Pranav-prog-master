@@ -121,8 +121,8 @@ const pranav_prog_master: Developer = {
   <a href="mailto:pranavbadgujar843@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
   <a href="https://leetcode.com/u/pranavbadgujar/"><img src="https://img.shields.io/badge/LeetCode-5E5B5B?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
   <a href="https://stackoverflow.com/users/30034541/pranav-badgujar"><img src="https://img.shields.io/badge/StackOverflow-ACA537?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow"/></a>
-  <a href="https://www.instagram.com/mr_pranav.xb_21"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-  <a href="https://www.threads.net/@mr_pranav.xb_21"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"/></a>
+  <a href="https://www.instagram.com/pranavbadgujar21"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.threads.net/@pranavbadgujar21"><img src="https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white" alt="Threads"/></a>
   <a href="https://www.hackerrank.com/profile/pranavbadgujar81"><img src="https://img.shields.io/badge/HackerRank-008A00?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank"/></a>
 </p>
 
