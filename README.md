@@ -80,13 +80,13 @@ const pranav_prog_master: Developer = {
 <h3 align="center">Programming Languages</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp,java,rust,css" alt="Python, JavaScript, TypeScript, C, C++, Java, Rust, CSS"/>
-  <img src="assets/ejs.svg" width="48" height="48" alt="EJS"/>
+  <img src="ejs.svg" width="48" height="48" alt="EJS"/>
 </p>
 
 <h3 align="center">Backend Development &amp; Frameworks</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,flask,django,react,nextjs,tailwind" alt="Node.js, Express.js, FastAPI, Flask, Django, React, Next.js, Tailwind CSS"/>
-  <img src="assets/restapi.svg" width="48" height="48" alt="REST API"/>
+  <img src="restapi.svg" width="48" height="48" alt="REST API"/>
 </p>
 
 <h3 align="center">Databases</h3>
@@ -96,10 +96,10 @@ const pranav_prog_master: Developer = {
 
 <h3 align="center">Data Analytics &amp; Machine Learning</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/IBM_watsonx-1261FE?style=for-the-badge" alt="IBM watsonx"/>
+  <img src="pandas.svg" width="48" height="48" alt="Pandas"/>
+  <img src="numpy.svg" width="48" height="48" alt="NumPy"/>
+  <img src="matplotlib.svg" width="48" height="48" alt="Matplotlib"/>
+</p>
 </p>
 
 <h3 align="center">Tools, Cloud &amp; DevOps</h3>
@@ -110,7 +110,7 @@ const pranav_prog_master: Developer = {
 <h3 align="center">Design &amp; UI/UX</h3>
 <p align="center">
   <img src="https://skillicons.dev/icons?i=figma" alt="Figma"/>
-  <img src="assets/responsive.svg" width="48" height="48" alt="Responsive Web Design"/>
+  <img src="responsive.svg" width="48" height="48" alt="Responsive Web Design"/>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""/></p>
