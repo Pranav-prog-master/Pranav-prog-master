@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="235" viewBox="540 83 506 235" role="img" aria-label="MOVIESHUB">
+<defs><pattern id="plus" width="34" height="30" patternUnits="userSpaceOnUse" x="28" y="84"><path d="M8 0h8v8h8v8h-8v8H8v-8H0V8h8z" fill="#223c64"/></pattern></defs>
+<clipPath id="c1"><rect x="541" y="84" width="504" height="233" rx="12"/></clipPath><g clip-path="url(#c1)"><rect x="541" y="84" width="504" height="233" fill="#000000" />
+<rect x="541" y="84" width="504" height="59" fill="#152338" />
+<rect x="541" y="84" width="504" height="59" fill="url(#plus)" />
+</g>
+<rect x="541" y="84" width="504" height="233" fill="none" rx="12" stroke="#2a303c"/>
+<rect x="557" y="100" width="138" height="27" fill="#f1f3f4" />
+<text x="567" y="118" font-size="12" fill="#14161c" font-family="Consolas,Menlo,monospace" font-weight="bold">(02) EJS</text>
+<rect x="986" y="92" width="43" height="43" fill="#f1f3f4" />
+<rect x="995" y="101" width="12" height="12" fill="#63a4f5" />
+<rect x="1011" y="113" width="9" height="9" fill="#14161c" />
+<text x="560" y="180" font-size="23" fill="#f4f5f7" font-family="Segoe UI,Helvetica,Arial,sans-serif" font-weight="800">MOVIESHUB</text>
+<text x="1026" y="179" font-size="11" fill="#7d8494" font-family="Consolas,Menlo,monospace" text-anchor="end">★ 0 ↗</text>
+<text x="560" y="211" font-size="15" fill="#b6bbc6" font-family="Segoe UI,Helvetica,Arial,sans-serif" >Open-source EJS repository by @pranav-prog-master.</text>
+<rect x="560" y="267" width="467" height="1" fill="#262b36" />
+<text x="560" y="294" font-size="12" fill="#7d8494" font-family="Consolas,Menlo,monospace" >EJS · ★ 0 · Forks 0 · OSS</text>
+</svg>
