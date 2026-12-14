@@ -7,8 +7,8 @@
     <td width="64%" align="center">
       <sub>RECRUITER SIGNAL BRIEF · pranav-prog-master</sub>
       <h1>Badgujar Pranav</h1>
-      <h2>Frontend or full-stack engineer</h2>
-      <p>Aspiring Software Engineer | Problem Solver | Crafting Clean &amp; Optimized Code | UX/UI Focused | Skilled in React, Node.js, EJS, MongoDB, Tailwind CSS</p>
+      <h2>Backend Developer && Data Analytics</h2>
+      <p>Aspiring Software Engineer | Problem Solver | Crafting Clean &amp; Optimized Code | Skilled in Node.js, FastAPI, Flask, Django</p>
       <p><b>● Building and sharing work in public</b></p>
       <p><sub>Based in Ahmedabad</sub></p>
       <p><a href="https://github.com/Pranav-prog-master">GitHub</a></p>
@@ -25,7 +25,7 @@
   <tr>
     <td width="33%">
       <h3>Role fit</h3>
-      <p>Frontend or full-stack engineer · JavaScript · Python · TypeScript</p>
+      <p>Backend Developer && Data Analytics · JavaScript · Python · TypeScript</p>
     </td>
     <td width="33%">
       <h3>Public proof</h3>
@@ -38,7 +38,7 @@
   </tr>
 </table>
 
-<sub>Aspiring Software Engineer | Problem Solver | Crafting Clean &amp; Optimized Code | UX/UI Focused | Skilled in React, Node.js, EJS, MongoDB, Tailwind CSS</sub>
+<sub>Aspiring Software Engineer | Problem Solver | Crafting Clean &amp; Optimized Code | UX/UI Focused | Skilled in Node.js, FastAPI, Flask, Django</sub>
 
 ## Proof at a glance
 
@@ -62,14 +62,14 @@ const pranav_prog_master: Developer = {
   stack:     ["Python", "JavaScript", "TypeScript", "C", "C++", "Java", "Rust"],
   backend:   ["Node.js", "Express.js", "FastAPI", "Flask", "Django", "React", "Next.js", "REST API"],
   databases: ["MongoDB", "MySQL", "PostgreSQL", "Redis", "Firebase", "Supabase"],
-  data:      ["Pandas", "NumPy", "Matplotlib", "IBM watsonx"],
+  data:      ["Pandas", "NumPy", "Matplotlib"],
   tools:     ["Git", "GitHub", "Postman", "Docker", "AWS", "Kubernetes", "VS Code", "GitHub Actions"],
   design:    ["Figma", "Responsive Web Design"],
   mantra:    "Make useful things, then make them delightful 🚀",
 };
 ```
 
-> Aspiring Software Engineer | Problem Solver | Crafting Clean & Optimized Code | UX/UI Focused | Skilled in React, Node.js, EJS, MongoDB, Tailwind CSS
+> Aspiring Software Engineer | Problem Solver | Crafting Clean & Optimized Code | Skilled in React, Node.js, EJS, MongoDB, Tailwind CSS
 >
 > **Collaborations welcome when they are meaningful** 🤝
 
