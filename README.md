@@ -38,7 +38,6 @@
   </tr>
 </table>
 
-<sub>Aspiring Software Engineer | Problem Solver | Crafting Clean &amp; Optimized Code | UX/UI Focused | Skilled in Node.js, FastAPI, Flask, Django</sub>
 
 ## Proof at a glance
 
@@ -69,7 +68,7 @@ const pranav_prog_master: Developer = {
 };
 ```
 
-> Aspiring Software Engineer | Problem Solver | Crafting Clean & Optimized Code | Skilled in React, Node.js, EJS, MongoDB, Tailwind CSS
+> Aspiring Software Engineer | Problem Solver | Crafting Clean &amp; Optimized Code | UX/UI Focused | Skilled in Node.js, FastAPI, Flask, Django
 >
 > **Collaborations welcome when they are meaningful** 🤝
 
